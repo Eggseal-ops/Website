@@ -1,0 +1,9 @@
+[debug] [2026-04-28T21:33:34.717Z] ----------------------------------------------------------------------
+[debug] [2026-04-28T21:33:34.721Z] Command:       C:\Users\eitan\DOWNLO~1\firebase-tools-instant-win.exe C:\Users\eitan\.cache\firebase\tools\lib\node_modules\firebase-tools\lib\bin\firebase login
+[debug] [2026-04-28T21:33:34.722Z] CLI Version:   15.15.0
+[debug] [2026-04-28T21:33:34.722Z] Platform:      win32
+[debug] [2026-04-28T21:33:34.722Z] Node Version:  v20.18.2
+[debug] [2026-04-28T21:33:34.722Z] Time:          Tue Apr 28 2026 14:33:34 GMT-0700 (Pacific Daylight Time)
+[debug] [2026-04-28T21:33:34.722Z] ----------------------------------------------------------------------
+[debug] 
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
